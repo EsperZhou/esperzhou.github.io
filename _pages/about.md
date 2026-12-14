@@ -11,14 +11,18 @@ I am a first-year PhD student in Operations Research in the Department of Mechan
 
 Before starting my PhD, I earned a Bachelor of Science in Applied Mathematics and Statistics and a Master of Engineering with an emphasis in Data Analytics & Machine Learning, both at the University of Toronto.
 
-Research interests
+Research Interests
 ======
-My research spans decision-making under uncertainty, with a particular interest in applications to health care. Topics I work on include:
 
-- Stochastic programming
-- Online algorithms
-- Inverse optimization
-- Mechanism design
+I have broad interests at the intersection of operations research
+theory, theoretical computer science, and economics, including:
+
+- **Online algorithms and fair division**
+- **Inverse optimization**
+- **Mechanism design**
+- **Stochastic programming**
+
+I'm also interested in applying these tools to health care operations.
 
 Education
 ======
