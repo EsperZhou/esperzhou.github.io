@@ -1,6 +1,7 @@
 <article class="publication">
   <p class="publication-meta">{{ include.paper.status | escape }}</p>
   <h3><a href="{{ include.paper.url | relative_url }}">{{ include.paper.title | escape }}</a></h3>
+  {% if include.paper.authors %}<p class="publication-meta publication-authors">{{ include.paper.authors | join: ', ' | escape }}</p>{% endif %}
   {% if include.paper.summary %}<p>{{ include.paper.summary | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>{% else %}{{ include.paper.content }}{% endif %}
   {% if include.paper.link or include.paper.paperurl or include.paper.codeurl %}
     <ul class="publication-links" aria-label="Paper links">

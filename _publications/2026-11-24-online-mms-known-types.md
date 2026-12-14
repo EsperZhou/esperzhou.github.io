@@ -1,5 +1,7 @@
 ---
 title: "An Order-Optimal Square-Root Bound for Online Maximin Share Allocation with Known Types"
+authors:
+  - Zheyu Zhou
 collection: publications
 layout: folio
 category: preprint
