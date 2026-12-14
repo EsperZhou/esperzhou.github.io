@@ -1,0 +1,17 @@
+---
+layout: folio
+---
+{% comment %}Adapted from al-folio v0.16.3 _layouts/about.liquid. See assets/al-folio-license.txt.{% endcomment %}
+<header class="post-header">
+  <h1 class="post-title">{{ site.title | escape }}</h1>
+  <p class="desc">PhD student in Operations Research · University of Toronto</p>
+  <ul class="profile-links" id="contact" aria-label="Contact and profiles">
+    <li><a href="mailto:{{ site.author.email }}">Email</a></li>
+    <li><a href="https://github.com/{{ site.author.github }}">GitHub</a></li>
+    <li><a href="https://www.linkedin.com/in/{{ site.author.linkedin }}/">LinkedIn</a></li>
+  </ul>
+</header>
+<article class="biography">
+  <img class="profile" src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="{{ site.title | escape }}">
+  {{ content }}
+</article>

@@ -1,0 +1,12 @@
+<article class="publication">
+  <p class="publication-meta">{{ include.paper.status | escape }}</p>
+  <h3><a href="{{ include.paper.url | relative_url }}">{{ include.paper.title | escape }}</a></h3>
+  {% if include.paper.summary %}<p>{{ include.paper.summary | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>{% else %}{{ include.paper.content }}{% endif %}
+  {% if include.paper.link or include.paper.paperurl or include.paper.codeurl %}
+    <ul class="publication-links" aria-label="Paper links">
+      {% if include.paper.link %}<li><a href="{{ include.paper.link }}">arXiv</a></li>{% endif %}
+      {% if include.paper.paperurl %}<li><a href="{{ include.paper.paperurl }}">PDF</a></li>{% endif %}
+      {% if include.paper.codeurl %}<li><a href="{{ include.paper.codeurl }}">Lean 4</a></li>{% endif %}
+    </ul>
+  {% endif %}
+</article>

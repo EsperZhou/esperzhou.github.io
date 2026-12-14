@@ -1,16 +1,15 @@
 ---
-layout: archive
 title: "Coursework"
 permalink: /coursework/
-author_profile: true
+layout: folio
 ---
 
 {% include base_path %}
 
 All courses were taken at the University of Toronto. Courses marked *joint* were offered jointly to undergraduate and graduate students; both course codes are listed. Full-year courses are listed under the term in which they began.
 
-Graduate coursework
-======
+## Graduate coursework
+
 
 Fall 2026 (Ph.D.)
 ------
@@ -31,8 +30,8 @@ Fall 2025 (M.Eng.)
 * **MIE1605H**: Stochastic Processes
 * **MIE1615H**: Markov Decision Processes
 
-Undergraduate coursework
-======
+## Undergraduate coursework
+
 
 Fall 2024
 ------

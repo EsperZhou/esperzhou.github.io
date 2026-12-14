@@ -1,7 +1,8 @@
 ---
 title: "Dynamic and Robust Loss-Ratio Models for Home Health Care Scheduling"
 collection: publications
-category: working
+layout: folio
+category: ongoing
 permalink: /publication/loss-ratio-home-health-care
 date: 2026-09-01
 status: "Work in progress"

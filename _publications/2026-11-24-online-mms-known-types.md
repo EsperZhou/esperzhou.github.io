@@ -1,7 +1,10 @@
 ---
 title: "An Order-Optimal Square-Root Bound for Online Maximin Share Allocation with Known Types"
 collection: publications
-category: working
+layout: folio
+category: preprint
+featured: true
+summary: "For online fair division with *k* known valuation types, I give a deterministic polynomial-time algorithm that improves the maximin-share guarantee from 1/*k* to the optimal order Θ(*k*<sup>−1/2</sup>)."
 permalink: /publication/online-mms-known-types
 date: 2026-11-24
 status: "arXiv preprint arXiv:2611.31732, 2026"

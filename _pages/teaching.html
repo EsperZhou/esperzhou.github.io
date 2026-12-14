@@ -1,12 +1,9 @@
 ---
-layout: archive
-title: "Teaching"
+layout: folio
+title: Teaching
 permalink: /teaching/
-author_profile: true
 ---
-
-{% include base_path %}
-
-{% for post in site.teaching reversed %}
-  {% include archive-single.html %}
+{% for course in site.teaching reversed %}
+  <h2><a href="{{ course.url | relative_url }}">{{ course.title | escape }}</a></h2>
+  {{ course.content }}
 {% endfor %}
