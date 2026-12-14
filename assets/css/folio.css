@@ -1,12 +1,12 @@
 /* Compact al-folio adaptation. Upstream license: ../al-folio-license.txt */
 :root {
-  color-scheme: light;
-  --background: #fff;
-  --text: #19212c;
-  --muted: #536171;
-  --accent: #244e78;
-  --line: #dce3e9;
-  --surface: #f5f8fb;
+  color-scheme: dark;
+  --background: #101113;
+  --text: #eeeae3;
+  --muted: #afb3bc;
+  --accent: #a4bfdf;
+  --line: #353940;
+  --surface: #191b1f;
 }
 
 * { box-sizing: border-box; }
