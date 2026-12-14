@@ -9,12 +9,14 @@ layout: compress
   <head>
     {% include head.html %}
     {% include head/custom.html %}
+    {% include editorial-assets.html %}
   </head>
 
-  <body>
+  <body class="editorial-legacy">
 
     {% include browser-upgrade.html %}
-    {% include masthead.html %}
+    <a class="skip-link" href="#main">Skip to content</a>
+    {% include editorial-header.html %}
 
     {{ content }}
 

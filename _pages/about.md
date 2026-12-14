@@ -23,7 +23,7 @@ theory, theoretical computer science, and economics, including:
 
 I'm also interested in applying these tools to health care operations.
 
-## Selected Research
+## News {#selected-research}
 
 {% assign featured = site.publications | where: 'featured', true %}
 {% for paper in featured %}
