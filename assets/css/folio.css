@@ -169,6 +169,11 @@ a:focus-visible { outline: 1px solid var(--accent); outline-offset: 4px; }
 
 .profile-links { gap: .1rem .85rem; }
 
+@media (hover: none) {
+  .profile-links a { transition: none; }
+  .profile-links a:hover { text-decoration-thickness: 1px; }
+}
+
 .post, .editorial-legacy #main {
   padding-block: clamp(1.8rem, 5vw, 2.8rem) clamp(3.75rem, 9vw, 6rem);
   overflow-wrap: anywhere;
