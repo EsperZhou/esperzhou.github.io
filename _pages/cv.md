@@ -25,9 +25,14 @@ redirect_from:
 * Stochastic programming
 * Applications in health care operations
 
-## Preprint
+## Preprints {#preprint}
 
-* [An Order-Optimal Square-Root Bound for Online Maximin Share Allocation with Known Types]({{ '/publication/online-mms-known-types' | relative_url }}), 2026.
+{% assign preprints = site.publications | where: 'category', 'preprint' | sort: 'date' | reverse %}
+<ul>
+{% for paper in preprints %}
+  <li><a href="{{ paper.url | relative_url }}">{{ paper.title | escape }}</a>{% if paper.authors %}, {{ paper.authors | join: ', ' | escape }}{% endif %}, {{ paper.date | date: '%Y' }}.</li>
+{% endfor %}
+</ul>
 
 ## Research experience
 
