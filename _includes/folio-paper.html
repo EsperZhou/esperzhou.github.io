@@ -1,6 +1,9 @@
 <article class="publication">
   <p class="publication-meta">{{ include.paper.status | escape }}</p>
-  <h3><a href="{{ include.paper.url | relative_url }}">{{ include.paper.title | escape }}</a></h3>
+  <h3>
+    {% if include.number %}{% if include.number < 10 %}0{% endif %}{{ include.number }}. {% endif %}
+    <a href="{{ include.paper.url | relative_url }}">{{ include.paper.title | escape }}</a>
+  </h3>
   {% if include.paper.authors %}<p class="publication-meta publication-authors">{{ include.paper.authors | join: ', ' | escape }}</p>{% endif %}
   {% if include.paper.summary %}<p>{{ include.paper.summary | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>{% else %}{{ include.paper.content }}{% endif %}
   {% if include.show_ai_use and include.paper.ai_use %}
