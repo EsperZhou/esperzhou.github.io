@@ -4,7 +4,8 @@ authors:
   - Zheyu Zhou
 collection: publications
 layout: folio
-category: preprint
+category: ai-assisted-preprint
+ai_use: "AI helped develop proof arguments, search for counterexamples, write verification scripts, and review the revised manuscript."
 featured: true
 summary: "I determine the sharp asymptotic deterministic guarantees for online maximin share and truncated proportional share when the possible valuation types are known."
 permalink: /publication/online-mms-known-types
