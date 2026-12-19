@@ -1,7 +1,7 @@
 <article class="publication">
   <p class="publication-meta">{{ include.paper.status | escape }}</p>
   <h3>
-    {% if include.number %}<span>A{% if include.number < 10 %}0{% endif %}{{ include.number }}</span> {% endif %}
+    {% if include.number %}<span>[A{% if include.number < 10 %}0{% endif %}{{ include.number }}]</span> {% endif %}
     <a href="{{ include.paper.url | relative_url }}">{{ include.paper.title | escape }}</a>
   </h3>
   {% if include.paper.authors %}<p class="publication-meta publication-authors">{{ include.paper.authors | join: ', ' | escape }}</p>{% endif %}
