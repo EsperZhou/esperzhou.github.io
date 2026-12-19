@@ -14,9 +14,9 @@ permalink: /publications/
 {% endif %}
 {% if ai_preprints.size > 0 %}
   <h2 id="ai-assisted-preprints">AI-assisted Preprints</h2>
-  <p>I used AI extensively to develop these preprints. I plan to check the proofs myself and revise the manuscripts as needed.</p>
+  <p>AI helped develop the proofs and draft or revise the manuscripts below. I plan to work through the proofs myself and post revised versions as they become available.</p>
   {% for paper in ai_preprints %}
-    {% include folio-paper.html paper=paper show_ai_use=true %}
+    {% include folio-paper.html paper=paper show_ai_use=true number=forloop.index %}
   {% endfor %}
 {% endif %}
 <h2>Work in Progress</h2>
