@@ -4,11 +4,21 @@ title: Research
 permalink: /publications/
 ---
 {% assign preprints = site.publications | where: 'category', 'preprint' | sort: 'date' | reverse %}
+{% assign ai_preprints = site.publications | where: 'category', 'ai-assisted-preprint' | sort: 'date' | reverse %}
 {% assign ongoing = site.publications | where: 'category', 'ongoing' | sort: 'date' | reverse %}
-<h2>Preprints</h2>
-{% for paper in preprints %}
-  {% include folio-paper.html paper=paper %}
-{% endfor %}
+{% if preprints.size > 0 %}
+  <h2>Preprints</h2>
+  {% for paper in preprints %}
+    {% include folio-paper.html paper=paper %}
+  {% endfor %}
+{% endif %}
+{% if ai_preprints.size > 0 %}
+  <h2 id="ai-assisted-preprints">AI-assisted Preprints</h2>
+  <p>I used AI extensively to develop these preprints. I plan to check the proofs myself and revise the manuscripts as needed.</p>
+  {% for paper in ai_preprints %}
+    {% include folio-paper.html paper=paper show_ai_use=true %}
+  {% endfor %}
+{% endif %}
 <h2>Work in Progress</h2>
 {% for paper in ongoing %}
   {% include folio-paper.html paper=paper %}
