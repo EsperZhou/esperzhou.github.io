@@ -3,6 +3,9 @@
   <h3><a href="{{ include.paper.url | relative_url }}">{{ include.paper.title | escape }}</a></h3>
   {% if include.paper.authors %}<p class="publication-meta publication-authors">{{ include.paper.authors | join: ', ' | escape }}</p>{% endif %}
   {% if include.paper.summary %}<p>{{ include.paper.summary | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>{% else %}{{ include.paper.content }}{% endif %}
+  {% if include.show_ai_use and include.paper.ai_use %}
+    <p>{{ include.paper.ai_use | escape }}</p>
+  {% endif %}
   {% if include.paper.link or include.paper.paperurl or include.paper.codeurl %}
     <ul class="publication-links" aria-label="Paper links">
       {% if include.paper.link %}<li><a href="{{ include.paper.link }}">arXiv</a></li>{% endif %}
