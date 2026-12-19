@@ -4,7 +4,8 @@ authors:
   - Zheyu Zhou
 collection: publications
 layout: folio
-category: preprint
+category: ai-assisted-preprint
+ai_use: "AI helped explore algorithms and worst-case inputs, develop and audit proofs, and draft and edit the manuscript."
 featured: true
 summary: "A deterministic learner attains optimal-order regret with one linear optimization call per round and additional work independent of the horizon."
 permalink: /publication/online-inverse-linear-optimization
