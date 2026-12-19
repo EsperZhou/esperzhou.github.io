@@ -5,7 +5,8 @@ authors:
   - Xuanze Li
 collection: publications
 layout: folio
-category: preprint
+category: ai-assisted-preprint
+ai_use: "AI helped explore scheduling algorithms and worst-case inputs, wrote the manuscript, and checked proofs and examples."
 featured: true
 summary: "We give tight guarantees for several cases of online single-machine throughput scheduling with equal slack and restarts."
 permalink: /publication/online-throughput-equal-slack
