@@ -169,6 +169,15 @@ a:focus-visible { outline: 1px solid var(--accent); outline-offset: 4px; }
 
 .profile-links { gap: .1rem .85rem; }
 
+@media (pointer: coarse) {
+  .header-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    touch-action: manipulation;
+  }
+}
+
 @media (hover: none) {
   .profile-links a { transition: none; }
   .profile-links a:hover { text-decoration-thickness: 1px; }
@@ -329,7 +338,7 @@ blockquote { border-inline-start: 1px solid var(--line); padding-inline-start: 1
 .editorial-legacy #main .page__content :is(p, li, dl) { font-family: var(--sans); }
 .editorial-legacy .page__content a:hover img { box-shadow: none; }
 
-@media (width < 640px) {
+@media not all and (min-width: 640px) {
   .site-header--with-profile { grid-template-columns: minmax(0, 1fr); gap: 1.1rem; }
   .profile { grid-area: 1 / 1; width: 5.5rem; }
   .site-header--with-profile .site-identity { grid-area: 2 / 1; }
