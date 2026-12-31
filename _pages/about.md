@@ -26,9 +26,7 @@ I'm also interested in applying these tools to health care operations.
 ## News {#selected-research}
 
 {% assign featured = site.publications | where: 'featured', true %}
-{% for paper in featured %}
-  {% include folio-paper.html paper=paper %}
-{% endfor %}
+{% include folio-topics.html papers=featured %}
 
 [All research]({{ '/publications/' | relative_url }})
 

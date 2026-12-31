@@ -27,7 +27,7 @@ redirect_from:
 
 ## Preprints {#preprint}
 
-{% assign preprints = site.publications | where: 'category', 'preprint' | sort: 'date' | reverse %}
+{% assign preprints = site.publications | where_exp: "paper", "paper.category contains 'preprint'" | sort: 'date' | reverse %}
 <ul>
 {% for paper in preprints %}
   <li><a href="{{ paper.url | relative_url }}">{{ paper.title | escape }}</a>{% if paper.authors %}, {{ paper.authors | join: ', ' | escape }}{% endif %}, {{ paper.date | date: '%Y' }}.</li>

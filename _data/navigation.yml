@@ -1,9 +1,9 @@
 main:
   - title: Publications
     url: /publications/
-  - title: Coursework
-    url: /coursework/
   - title: Teaching
     url: /teaching/
   - title: CV
     url: /cv/
+  - title: Coursework
+    url: /coursework/

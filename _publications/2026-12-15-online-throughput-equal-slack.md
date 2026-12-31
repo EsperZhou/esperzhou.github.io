@@ -8,6 +8,8 @@ layout: folio
 category: ai-assisted-preprint
 ai_use: "AI helped explore scheduling algorithms and worst-case inputs, wrote the manuscript, and checked proofs and examples."
 featured: true
+topic: scheduling
+paper_number: 1
 summary: "We give tight guarantees for several cases of online single-machine throughput scheduling with equal slack and restarts."
 permalink: /publication/online-throughput-equal-slack
 date: 2026-12-15

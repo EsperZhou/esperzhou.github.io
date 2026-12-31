@@ -1,0 +1,9 @@
+{% for topic in site.data.research_topics %}
+  {% assign papers = include.papers | where: 'topic', topic.id | sort: 'date' | reverse %}
+  {% if papers.size > 0 %}
+<h3 id="{{ topic.id }}">{{ topic.title | escape }}</h3>
+    {% for paper in papers %}
+{% include folio-paper.html paper=paper show_ai_use=include.show_ai_use level=4 %}
+    {% endfor %}
+  {% endif %}
+{% endfor %}

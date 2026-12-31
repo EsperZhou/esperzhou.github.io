@@ -232,14 +232,14 @@ strong { font-weight: 600; }
 
 .publication { padding: .5rem 0 1rem; }
 .publication + .publication { border-top: 1px solid var(--line); padding-top: 1rem; }
-.post .publication h3 {
+.post .publication :is(h3, h4) {
   margin: .2rem 0 .4rem;
   font: 500 1.0625rem/1.45 var(--sans);
   letter-spacing: 0;
 }
 
-.publication h3 a { color: var(--text); text-decoration-color: transparent; }
-.publication h3 a:hover, .publication h3 a:focus-visible { text-decoration-color: var(--accent); }
+.publication :is(h3, h4) a { color: var(--text); text-decoration-color: transparent; }
+.publication :is(h3, h4) a:hover, .publication :is(h3, h4) a:focus-visible { text-decoration-color: var(--accent); }
 .publication p { margin-bottom: .45rem; color: var(--muted); }
 .publication-meta { color: var(--muted); }
 .post-header .publication-meta { margin: .65rem 0 0; }

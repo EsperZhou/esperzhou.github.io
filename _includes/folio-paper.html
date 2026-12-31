@@ -1,9 +1,9 @@
 <article class="publication">
   <p class="publication-meta">{{ include.paper.status | escape }}</p>
-  <h3>
-    {% if include.number %}<span>[A{% if include.number < 10 %}0{% endif %}{{ include.number }}]</span> {% endif %}
+  <h{{ include.level | default: 3 }}>
+    {% if include.show_ai_use and include.paper.paper_number %}<span>[A{% if include.paper.paper_number < 10 %}0{% endif %}{{ include.paper.paper_number }}]</span> {% endif %}
     <a href="{{ include.paper.url | relative_url }}">{{ include.paper.title | escape }}</a>
-  </h3>
+  </h{{ include.level | default: 3 }}>
   {% if include.paper.authors %}<p class="publication-meta publication-authors">{{ include.paper.authors | join: ', ' | escape }}</p>{% endif %}
   {% if include.paper.summary %}<p>{{ include.paper.summary | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>{% else %}{{ include.paper.content }}{% endif %}
   {% if include.show_ai_use and include.paper.ai_use %}
@@ -11,7 +11,7 @@
   {% endif %}
   {% if include.paper.link or include.paper.paperurl or include.paper.codeurl %}
     <ul class="publication-links" aria-label="Paper links">
-      {% if include.paper.link %}<li><a href="{{ include.paper.link }}">arXiv</a></li>{% endif %}
+      {% if include.paper.link %}<li><a href="{{ include.paper.link }}">{{ include.paper.repository | default: "arXiv" | escape }}</a></li>{% endif %}
       {% if include.paper.paperurl %}<li><a href="{{ include.paper.paperurl }}">PDF</a></li>{% endif %}
       {% if include.paper.codeurl %}<li><a href="{{ include.paper.codeurl }}">Lean 4</a></li>{% endif %}
     </ul>
