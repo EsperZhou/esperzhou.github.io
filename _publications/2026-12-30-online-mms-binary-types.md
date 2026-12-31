@@ -7,12 +7,13 @@ layout: folio
 category: ai-assisted-preprint
 ai_use: "AI wrote most of the text. I have checked and understood some parts, but not all."
 featured: true
+news_date: 2026-12-30
 topic: mms
 paper_number: 5
 summary: "For known binary types, the optimal deterministic MMS guarantee is characterized by a pair covering problem."
 permalink: /publication/online-mms-binary-types
 date: 2026-12-30
-status: "Hexagon preprint hexagon:2612.12011v1, December 2026"
+status: "Hexagon preprint hexagon:2612.12011v1, December 30, 2026"
 repository: Hexagon
 link: "https://hexagonmath.org/2612.12011v1"
 paperurl: "https://hexagonmath.org/pdf/2612.12011v1"

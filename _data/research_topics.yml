@@ -1,6 +1,6 @@
 - id: mms
-  title: Maximin Shares (MMS)
+  title: Online Fair Division
 - id: scheduling
-  title: Scheduling
+  title: Online Throughput Problem
 - id: io
-  title: Inverse Optimization (IO)
+  title: Inverse Optimization

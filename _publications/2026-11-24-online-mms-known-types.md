@@ -7,12 +7,13 @@ layout: folio
 category: ai-assisted-preprint
 ai_use: "AI helped develop proof arguments, search for counterexamples, write verification scripts, and review the revised manuscript."
 featured: true
+news_date: 2026-12-15
 topic: mms
 paper_number: 3
 summary: "I determine the sharp asymptotic deterministic guarantees for online maximin share and truncated proportional share when the possible valuation types are known."
 permalink: /publication/online-mms-known-types
 date: 2026-11-24
-status: "arXiv preprint arXiv:2611.31732, revised December 2026"
+status: "arXiv preprint arXiv:2611.31732, revised December 15, 2026"
 link: "https://arxiv.org/abs/2611.31732v2"
 paperurl: "https://arxiv.org/pdf/2611.31732v2"
 ---

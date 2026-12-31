@@ -7,12 +7,13 @@ layout: folio
 category: ai-assisted-preprint
 ai_use: "AI wrote most of the text. I have checked and understood some parts, but not all."
 featured: true
+news_date: 2026-12-27
 topic: scheduling
 paper_number: 4
 summary: "With arbitrary slack and restarts, the optimal deterministic ratio is 1/4. One fair random bit gives a ratio of 1/3 in expectation."
 permalink: /publication/online-throughput-arbitrary-slack
 date: 2026-12-27
-status: "Hexagon preprint hexagon:2612.09209v1, December 2026"
+status: "Hexagon preprint hexagon:2612.09209v1, December 27, 2026"
 repository: Hexagon
 link: "https://hexagonmath.org/2612.09209v1"
 paperurl: "https://hexagonmath.org/pdf/2612.09209v1"

@@ -7,12 +7,13 @@ layout: folio
 category: ai-assisted-preprint
 ai_use: "AI helped explore algorithms and worst-case inputs, develop and audit proofs, and draft and edit the manuscript."
 featured: true
+news_date: 2026-12-21
 topic: io
 paper_number: 2
 summary: "A deterministic learner achieves optimal-order regret using one linear optimization call and quadratic additional work per round."
 permalink: /publication/online-inverse-linear-optimization
 date: 2026-12-15
-status: "arXiv preprint arXiv:2612.23967, revised December 2026"
+status: "arXiv preprint arXiv:2612.23967, revised December 21, 2026"
 link: "https://arxiv.org/abs/2612.23967v2"
 paperurl: "https://arxiv.org/pdf/2612.23967v2"
 ---
